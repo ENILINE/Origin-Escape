@@ -1,0 +1,6 @@
+setblock 6 200 4 minecraft:lectern[has_book=true,facing=west]
+setblock 6 200 5 minecraft:lectern[has_book=true,facing=west]
+setblock 6 200 6 minecraft:lectern[has_book=true,facing=west]
+data modify block 6 200 4 Book set value {id:"minecraft:written_book",Count:1b,tag:{title:"title",author:"author",pages:["{\"text\": \"欢迎来到原点逃逸！\\n请加入一个队伍，游戏开始后和队友一起尽快远离原点\\n\\n每隔3分钟，离原点最远的队伍将获得4分，二、三、四名将获得3、2、1分\\n\\n结算时只计算队内离原点最远的队员\\n\\n与原点的距离定义为max(|x|,|z|)，建议沿坐标轴跑。在地狱或末地的坐标正常计算\\n\"}"]}}
+data modify block 6 200 5 Book set value {id:"minecraft:written_book",Count:1b,tag:{title:"title",author:"author",pages:["{\"text\": \"4个队伍的出生点分别为(±10000,0),(0,±10000)\\n\\n游戏时长90分钟，共结算30次。游戏结束时最远的队伍额外获得10分\\n\\n游戏基于纯原版，但有如下改变：\\n1.玩家血量上限为40；\\n2.达成进度“远程折跃”奖励一个鞘翅；\\n3.你可以使用\\n/trigger tp set 1\\n\"}"]}}
+data modify block 6 200 6 Book set value {id:"minecraft:written_book",Count:1b,tag:{title:"title",author:"author",pages:["{\"text\": \"传送至与你距离大于10000且在同维度的一名随机队友处\\n\\n点击(0,0)处的按钮以开始游戏\\n\\nThat's all! Glhf.\\n\\n数据包作者：ENILINE\\nB站关注备长中线，谢谢喵\\n\\n\\n\\n\"}"]}}

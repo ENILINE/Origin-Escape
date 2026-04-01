@@ -7,8 +7,6 @@ execute as @a[team=yellow] run function origin_escape:decide/compute_max
 execute as @a[team=green] run function origin_escape:decide/compute_max
 execute as @a[team=blue] run function origin_escape:decide/compute_max
 
-#due to the special data (1-4 teams receive 4-1 points), all teams will be given 1 point first, and then compare the distance with each other. the team with larger distance will be given 1 point
-#quite easy to code, but cannot work if the amount of point is changed
 scoreboard players add red escape_score 1
 scoreboard players add yellow escape_score 1
 scoreboard players add blue escape_score 1
@@ -25,6 +23,12 @@ execute if score green last_distance >= blue last_distance run scoreboard player
 execute if score blue last_distance >= red last_distance run scoreboard players add blue escape_score 1
 execute if score blue last_distance >= yellow last_distance run scoreboard players add blue escape_score 1
 execute if score blue last_distance >= green last_distance run scoreboard players add blue escape_score 1
+
+#void team
+execute if score red last_distance matches 0 run function origin_escape:decide/minus_1
+execute if score yellow last_distance matches 0 run function origin_escape:decide/minus_1
+execute if score green last_distance matches 0 run function origin_escape:decide/minus_1
+execute if score blue last_distance matches 0 run function origin_escape:decide/minus_1
 
 scoreboard players set countdown countdown 180
 scoreboard players add round round 1

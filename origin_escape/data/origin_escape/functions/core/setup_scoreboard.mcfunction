@@ -42,9 +42,13 @@ scoreboard players set @a tp 0
 scoreboard objectives add bool_started dummy
 scoreboard players set bool_started bool_started 0
 
+
 scoreboard objectives add overall_max_dist dummy
 #a bool which means the overall max distance owner
 scoreboard players set red overall_max_dist 0
 scoreboard players set yellow overall_max_dist 0
 scoreboard players set green overall_max_dist 0
 scoreboard players set blue overall_max_dist 0
+
+scoreboard objectives add warm_up_unlocked dummy
+scoreboard players add warm_up_unlocked warm_up_unlocked 0

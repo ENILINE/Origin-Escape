@@ -1,2 +1,3 @@
 function origin_escape:player/tp_green_spawn
+function origin_escape:handle_around_hub/give_written_book
 advancement revoke @s only origin_escape:around_hub

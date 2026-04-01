@@ -20,6 +20,10 @@ fill -10001 200 -1 -9999 202 1 minecraft:air
 fill -1 200 9999 1 202 10001 minecraft:air
 fill -1 200 -10001 1 202 -9999 minecraft:air
 
+fill -1 201 -1 1 201 1 minecraft:barrier
+setblock 0 201 0 minecraft:air
+#in case something unpredictable happens after death
+
 setblock 10000 199 0 glowstone
 setblock -10000 199 0 glowstone
 setblock 0 199 10000 glowstone

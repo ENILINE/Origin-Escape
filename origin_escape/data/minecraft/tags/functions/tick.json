@@ -1,6 +1,7 @@
 {
   "values": [
     "origin_escape:decide/end_game_options",
-    "origin_escape:tp/tp"
+    "origin_escape:tp/tp",
+    "origin_escape:core/max_health"
   ]
 }

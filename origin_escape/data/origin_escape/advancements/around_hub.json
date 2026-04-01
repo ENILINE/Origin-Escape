@@ -12,6 +12,6 @@
     }
   },
   "rewards": {
-    "function": "origin_escape:handle_around_hub/handle_around_hub"
+    "function": "origin_escape:handle_around_hub/hah"
   }
 }

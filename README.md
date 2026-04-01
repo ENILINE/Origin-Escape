@@ -10,7 +10,7 @@
 具体而言，4个队伍分别出生在（±10000，0），（0，±10000）。**每隔3分钟**结算一次，结算时1-4名的队伍分别获得4、3、2、1分。用`max(|x|,|z|)`确定距离，并在结算时向所有玩家公布每个队伍中离出生点最远的玩家的这个值。**游戏时长90分钟**，共结算30次。游戏结束时最远的队伍额外获得10分。玩家可以使用指令**传送**至距离大于10000的一名随机队友处。
 
 ## 下载与使用
-* [点击下载最新版本](https://github.com/ENILINE/origin_escape/releases/latest)
+* [点击下载最新版本](https://github.com/ENILINE/Origin-Escape/releases/latest)
 * 下载说明：在Assets文件列表里下载origin_escape.zip
 * 使用方法：
 	* 打开Java版Minecraft 1.16.1

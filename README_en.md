@@ -11,7 +11,7 @@ A group of players are divided into no more than **four teams**, and they set ou
 Specifically, the four teams are spawned at (±10000, 0) and (0, ±10000) respectively. **Settlements** occur every 3 minutes, during which the teams ranked 1-4 receive 4, 3, 2, and 1 point respectively. The distance is determined using `max(|x|,|z|)`, and this value is announced to all players during the settlement for the player in each team who is furthest from the spawn point. **The game lasts for 90 minutes**, with a total of 30 settlements. At the end of the game, the farthest team receives an additional 10 points. Players can use the command to **teleport** to a random teammate who is more than 10000 blocks away.
 
 ## Download and Usage
-* [Click to download the latest version](https://github.com/ENILINE/origin_escape/releases/latest) 
+* [Click to download the latest version](https://github.com/ENILINE/Origin-Escape/releases/latest) 
 * Download instructions: Download `origin_escape.zip` from the Assets file list
 * Usage: 
   * Open Java Edition Minecraft 1.16.1

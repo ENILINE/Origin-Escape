@@ -28,5 +28,6 @@ schedule clear origin_escape:countdown/play_exp_sound_1
 schedule clear origin_escape:countdown/play_exp_sound_2
 schedule clear origin_escape:countdown/play_exp_sound_3
 schedule clear origin_escape:countdown/title_display
+schedule clear origin_escape:warm_up/lava
 
 tp @a 0 200 0 -90 0
