@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "position": {
+          "x": {"min": -1.0, "max": 2.0},
+          "z": {"min": -6.0, "max": -3.0}
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "origin_escape:player/join_team_yellow"
+  }
+}

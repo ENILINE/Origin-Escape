@@ -1,0 +1,1 @@
+execute if score bool_started bool_started matches 2 as @a run function origin_escape:decide/end_game_options_0

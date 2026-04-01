@@ -1,0 +1,1 @@
+advancement revoke @s only origin_escape:around_hub

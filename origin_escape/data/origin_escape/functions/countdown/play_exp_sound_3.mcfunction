@@ -1,0 +1,1 @@
+execute as @a at @s run playsound entity.experience_orb.pickup master @s ~ ~ ~ 1 1.3

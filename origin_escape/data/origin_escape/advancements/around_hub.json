@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "position": {
+          "x": {"min": -1000, "max": 1000},
+          "z": {"min": -1000, "max": 1000}
+        },
+        "dimension": "minecraft:overworld"
+      }
+    }
+  },
+  "rewards": {
+    "function": "origin_escape:handle_around_hub/handle_around_hub"
+  }
+}

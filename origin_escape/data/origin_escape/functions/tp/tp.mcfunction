@@ -1,0 +1,1 @@
+execute if score bool_started bool_started matches 1 as @a run function origin_escape:tp/tp_at_s
